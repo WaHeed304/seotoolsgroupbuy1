@@ -34,7 +34,6 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon.ico" sizes="any" />
       </head>
       <body className={`${outfit.variable}`}>
-        <script dangerouslySetInnerHTML={{ __html: "document.addEventListener('click',function(event){const el=event.target.closest('a,button,[role=\"button\"]');if(!el)return;const label=((el.getAttribute('aria-label')||'')+' '+(el.innerText||el.textContent||'')).replace(/\\s+/g,' ').trim();if(/\\b(login|log\\s*in|sign\\s*up|signup|register|get\\s*started|order(?:\\s*now)?|buy(?:\\s*now)?|purchase)\\b/i.test(label)){event.preventDefault();event.stopImmediatePropagation();window.location.assign('https://pay.toolstap.com/');}},true);" }} />>
         {children}
       </body>
     </html>
